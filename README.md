@@ -248,11 +248,11 @@ Follow these instructions to set up and execute the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Nareshk-97/Pattern-Sence-Classifying-Fabric-Patterns-Using-Deep-Learningyou.git
+git clone https://github.com/Nareshk-97/Pattern-Sence-Classifying-Fabric-Patterns-Using-Deep-Learning.git
 ```
 
 ```bash
-cd Pattern-Sence-Classifying-Fabric-Patterns-Using-Deep-Learningyou
+cd Pattern-Sence-Classifying-Fabric-Patterns-Using-Deep-Learning
 ```
 
 ### 2. Create a Virtual Environment
